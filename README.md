@@ -12,20 +12,15 @@ The goal is to help haulers answer three questions before accepting a group of c
 - How much cargo space will each leg require?
 - In what order should I visit the stops to avoid backtracking?
 
-## Getting started
+## Download and run
 
-Download [Pyro.html](Pyro.html) using GitHub’s **Download raw file** button and open it in a modern browser. The page includes the tracker code. No installation or web server is required. Screenshot text recognition needs an internet connection to load Tesseract.js.
+**You need both files in the same folder.** [Pyro.html](src/Pyro.html) loads [cargo-tracker.js](src/cargo-tracker.js) from that folder.
 
-## Embedding the tracker
+1. [Download the project ZIP](https://github.com/avendretter/StarCitizen-PyroRedWingRepMissionPlanner/archive/refs/heads/main.zip) and extract it.
+2. Open the [src](src/) folder.
+3. Double-click `Pyro.html` to launch the planner in your browser. Keep `cargo-tracker.js` alongside it.
 
-To use the tracker on your own page, save [cargo-tracker.js](cargo-tracker.js) alongside your HTML file and add the following to the page body:
-
-```html
-<cargo-tracker></cargo-tracker>
-<script src="./cargo-tracker.js"></script>
-```
-
-The standalone page already includes this script, so you only need the separate file for embedding.
+No installation or web server is required. Screenshot text recognition needs an internet connection to load Tesseract.js.
 
 ## Credits
 
