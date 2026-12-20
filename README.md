@@ -14,11 +14,10 @@ The goal is to help haulers answer three questions before accepting a group of c
 
 ## Download and run
 
-**You need both files in the same folder.** [Pyro.html](src/Pyro.html) loads [cargo-tracker.js](src/cargo-tracker.js) from that folder.
+[**Download the latest release (ZIP)**](https://github.com/avendretter/StarCitizen-PyroRedWingRepMissionPlanner/releases/latest/download/Pyro-RedWing-Rep-Mission-Planner.zip)
 
-1. [Download the project ZIP](https://github.com/avendretter/StarCitizen-PyroRedWingRepMissionPlanner/archive/refs/heads/main.zip) and extract it.
-2. Open the [src](src/) folder.
-3. Double-click `Pyro.html` to launch the planner in your browser. Keep `cargo-tracker.js` alongside it.
+1. Extract the ZIP and keep `Pyro.html` and `cargo-tracker.js` in the same folder.
+2. Double-click `Pyro.html` to open the planner in your browser.
 
 No installation or web server is required. Screenshot text recognition needs an internet connection to load Tesseract.js.
 
