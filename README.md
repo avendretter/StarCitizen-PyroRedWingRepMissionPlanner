@@ -19,7 +19,18 @@ The goal is to help haulers answer three questions before accepting a group of c
 1. Extract the ZIP and keep `Pyro.html` and `cargo-tracker.js` in the same folder.
 2. Double-click `Pyro.html` to open the planner in your browser.
 
-No installation or web server is required. Screenshot text recognition needs an internet connection to load Tesseract.js.
+No installation or web server is required.
+
+## Import a contract from a screenshot (OCR)
+
+1. In mobiGlas, open the contract and capture a screenshot showing **Primary Objectives**. Make sure the station names and SCU amounts are visible.
+2. In the planner, click **+ Add contract** and expand **Import screenshot or text · Beta**.
+3. Press **Ctrl + V** to paste the screenshot or click **Choose screenshot** to select an image file. The planner reads the image automatically.
+4. Check the pickup and drop-off stations and SCU amounts. Correct any errors before clicking **Save contract**.
+
+If the planner misses a stop, crop the screenshot to **Primary Objectives** and try again. You can also paste or edit the objective text in the text box and click **Read objectives**.
+
+Image recognition requires an internet connection to load Tesseract.js. Your screenshot stays on your device.
 
 ## Credits
 
