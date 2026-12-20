@@ -12,9 +12,20 @@ The goal is to help haulers answer three questions before accepting a group of c
 - How much cargo space will each leg require?
 - In what order should I visit the stops to avoid backtracking?
 
-## Project status
+## Getting started
 
-The planner HTML file is pending upload. The intended setup is a single HTML file that opens directly in a modern browser, with no build step or Docker installation.
+Download [Pyro.html](Pyro.html) using GitHub’s **Download raw file** button and open it in a modern browser. The page includes the tracker code. No installation or web server is required. Screenshot text recognition needs an internet connection to load Tesseract.js.
+
+## Embedding the tracker
+
+To use the tracker on your own page, save [cargo-tracker.js](cargo-tracker.js) alongside your HTML file and add the following to the page body:
+
+```html
+<cargo-tracker></cargo-tracker>
+<script src="./cargo-tracker.js"></script>
+```
+
+The standalone page already includes this script, so you only need the separate file for embedding.
 
 ## Credits
 
