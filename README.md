@@ -2,6 +2,8 @@
 
 An unofficial browser-based tool for Star Citizen players planning cargo runs to build RedWing reputation in the Pyro system.
 
+![Cargo Tracker showing a seven-stop route through Pyro and a peak load of 478 SCU](preview.png)
+
 ## Planning a run
 
 The goal is to help haulers answer three questions before accepting a group of contracts:
