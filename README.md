@@ -16,7 +16,17 @@ The goal is to help haulers answer three questions before accepting a group of c
 
 The planner HTML file is pending upload. The intended setup is a single HTML file that opens directly in a modern browser, with no build step or Docker installation.
 
-## License and attribution
+## Credits
+
+All credit goes to **LoudGuns** and [**Frontier Consolidated**](https://frontierconsolidated.com/resources). Their resources formed the basis for this mission planner.
+
+## Disclaimer
+
+The project makes no claim of ownership over the source materials, data, names, or trademarks used or referenced here. All rights remain with their respective owners.
+
+This tool is provided as is, without warranty. Use it at your own risk. To the fullest extent permitted by law, the authors and contributors accept no liability for any loss or damage arising from its use.
+
+## License
 
 See [LICENSE](LICENSE) for the terms covering the original project code.
 
