@@ -1,0 +1,27 @@
+name: Package v1.0.2
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/package-v1-0-2.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 014ca80a626d6f30e5d24372622dd5a771f27717
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          cd src
+          node --check cargo-tracker.js
+          zip ../Pyro-RedWing-Rep-Mission-Planner.zip Pyro.html cargo-tracker.js
+          unzip -t ../Pyro-RedWing-Rep-Mission-Planner.zip
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0.2 Pyro-RedWing-Rep-Mission-Planner.zip --target 014ca80a626d6f30e5d24372622dd5a771f27717 --title 'Pyro RedWing Rep Mission Planner v1.0.2' --notes 'The planner now recognizes both delivery text formats, preserves stations when the SCU total is cropped, and retries image recognition with a second provider. Nyx Gateway now shows an external loading dock.
+
+          Extract the ZIP, keep both files together and open Pyro.html. Screenshot recognition requires an internet connection.'
