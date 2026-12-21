@@ -1,5 +1,5 @@
 ﻿(()=>{
-const ships={"100i": 2, "125a": 2, "135c": 6, "300i": 8, "315p": 12, "325a": 4, "350r": 4, "400i": 42, "600i": 44, "600i 2951 BIS": 44, "600i Executive Edition": 44, "600i Touring": 20, "890 Jump": 388, "A2 Hercules Starlifter": 216, "A2 Hercules Starlifter Wikelo War Special": 216, "Apollo Medivac": 32, "Apollo Triage": 32, "Apollo Triage Wikelo Sneak Special": 32, "Asgard": 180, "Asgard Wikelo War Special": 180, "Aurora Mk I CL": 6, "Aurora Mk I ES": 3, "Aurora Mk I LN": 3, "Aurora Mk I LX": 3, "Aurora Mk I MR": 3, "Aurora Mk I SE": 6, "Aurora Mk II": 2, "Avenger Titan": 8, "Avenger Titan Renegade": 8, "C1 Spirit": 64, "C1 Spirit Wikelo Special": 64, "C2 Hercules Starlifter": 696, "C8 Pisces": 4, "C8X Pisces Expedition": 4, "CSV-SM": 4, "Carrack": 456, "Carrack Expedition": 456, "Caterpillar": 576, "Caterpillar Pirate": 576, "Clipper": 12, "Clipper Wikelo War Special": 12, "Constellation Mk IV Andromeda": 96, "Constellation Mk IV Aquila": 96, "Constellation Mk IV Phoenix": 80, "Constellation Mk IV Taurus": 174, "Constellation Mk IV Taurus Wikelo War Special": 174, "Constellation Mk V Centaurus": 240, "Corsair": 72, "Corsair PYAM Exec": 72, "Cutlass Black": 46, "Cutlass Black PYAM Exec": 46, "Cutlass Blue": 12, "Cutlass Red": 12, "Cutter": 4, "Cutter Rambler": 2, "Cutter Scout": 2, "Cyclone": 1, "F7C Hornet Mk II": 2, "Galaxy": 64, "Golem OX": 64, "Hammerhead": 64, "Hermes": 288, "Hyun": 32, "Idris-M": 1326, "Idris-P": 1374, "Idris-P Wikelo War Special": 1374, "Intrepid": 8, "Intrepid Wikelo Work Special": 8, "Ironclad": 2200, "Ironclad Assault": 1440, "Liberator": 400, "M2 Hercules Starlifter": 522, "M80": 2, "MISC Fortune": 16, "MISC Fortune Wikelo Special": 16, "MISC Freelancer": 66, "MISC Freelancer DUR": 36, "MISC Freelancer MAX": 120, "MISC Freelancer MIS": 36, "MISC Hull A": 64, "MISC Hull B": 512, "MISC Hull C": 4608, "MISC Reliant Kore": 6, "MISC Reliant Tana": 1, "MISC Starfarer": 291, "MISC Starfarer Gemini": 291, "MISC Starlancer MAX": 224, "MISC Starlancer MAX Wikelo Work Special": 224, "MISC Starlancer TAC": 96, "MISC Starlancer TAC Wikelo War Special": 96, "MOLE": 32, "MOLE Alliance": 32, "MOTH": 224, "MPUV Cargo": 2, "MPUV Tractor": 16, "Mercury Star Runner": 114, "Mule": 1, "Mustang Alpha": 4, "Mustang CitizenCon 2948 Edition": 4, "Nomad": 24, "Paladin": 4, "Perseus": 96, "Polaris": 576, "Prowler Utility": 32, "Prowler Utility Wikelo Work Special": 32, "RAFT": 192, "RAFT Wikelo Work Special": 192, "Railen": 640, "Reclaimer": 420, "Reclaimer 2949 Best In Show Edition": 420, "Redeemer": 2, "SRV": 12, "Salvation": 6, "Shiv": 32, "Syulen": 6, "Syulen PYAM Exec": 6, "Tiburon": 64, "Tyilui": 96, "UTV": 1, "Valkyrie": 90, "Vulture": 12, "Zeus Mk II CL": 128, "Zeus Mk II ES": 32, "Zeus Mk II ES Wikelo Work Special": 32, "Galaxy Cargo": 720, "Galaxy Medical": 68}, names=["Ruin Station","Megumi Refuelling","Stanton Gateway","Orbituary","Starlight","Checkmate","Patch City","Rod’s Fuel & Supplies","Endgame","Gaslight","Nyx Gateway","Dudley & Daughters","Rat’s Nest","The Golden Riviera","Last Landings","Seer’s Canyon","Fallow Field"], docks=[0,1,2,3,5,9], sizes=[32,24,16,8,4,2,1]
+const ships={"100i": 2, "125a": 2, "135c": 6, "300i": 8, "315p": 12, "325a": 4, "350r": 4, "400i": 42, "600i": 44, "600i 2951 BIS": 44, "600i Executive Edition": 44, "600i Touring": 20, "890 Jump": 388, "A2 Hercules Starlifter": 216, "A2 Hercules Starlifter Wikelo War Special": 216, "Apollo Medivac": 32, "Apollo Triage": 32, "Apollo Triage Wikelo Sneak Special": 32, "Asgard": 180, "Asgard Wikelo War Special": 180, "Aurora Mk I CL": 6, "Aurora Mk I ES": 3, "Aurora Mk I LN": 3, "Aurora Mk I LX": 3, "Aurora Mk I MR": 3, "Aurora Mk I SE": 6, "Aurora Mk II": 2, "Avenger Titan": 8, "Avenger Titan Renegade": 8, "C1 Spirit": 64, "C1 Spirit Wikelo Special": 64, "C2 Hercules Starlifter": 696, "C8 Pisces": 4, "C8X Pisces Expedition": 4, "CSV-SM": 4, "Carrack": 456, "Carrack Expedition": 456, "Caterpillar": 576, "Caterpillar Pirate": 576, "Clipper": 12, "Clipper Wikelo War Special": 12, "Constellation Mk IV Andromeda": 96, "Constellation Mk IV Aquila": 96, "Constellation Mk IV Phoenix": 80, "Constellation Mk IV Taurus": 174, "Constellation Mk IV Taurus Wikelo War Special": 174, "Constellation Mk V Centaurus": 240, "Corsair": 72, "Corsair PYAM Exec": 72, "Cutlass Black": 46, "Cutlass Black PYAM Exec": 46, "Cutlass Blue": 12, "Cutlass Red": 12, "Cutter": 4, "Cutter Rambler": 2, "Cutter Scout": 2, "Cyclone": 1, "F7C Hornet Mk II": 2, "Galaxy": 64, "Golem OX": 64, "Hammerhead": 64, "Hermes": 288, "Hyun": 32, "Idris-M": 1326, "Idris-P": 1374, "Idris-P Wikelo War Special": 1374, "Intrepid": 8, "Intrepid Wikelo Work Special": 8, "Ironclad": 2200, "Ironclad Assault": 1440, "Liberator": 400, "M2 Hercules Starlifter": 522, "M80": 2, "MISC Fortune": 16, "MISC Fortune Wikelo Special": 16, "MISC Freelancer": 66, "MISC Freelancer DUR": 36, "MISC Freelancer MAX": 120, "MISC Freelancer MIS": 36, "MISC Hull A": 64, "MISC Hull B": 512, "MISC Hull C": 4608, "MISC Reliant Kore": 6, "MISC Reliant Tana": 1, "MISC Starfarer": 291, "MISC Starfarer Gemini": 291, "MISC Starlancer MAX": 224, "MISC Starlancer MAX Wikelo Work Special": 224, "MISC Starlancer TAC": 96, "MISC Starlancer TAC Wikelo War Special": 96, "MOLE": 32, "MOLE Alliance": 32, "MOTH": 224, "MPUV Cargo": 2, "MPUV Tractor": 16, "Mercury Star Runner": 114, "Mule": 1, "Mustang Alpha": 4, "Mustang CitizenCon 2948 Edition": 4, "Nomad": 24, "Paladin": 4, "Perseus": 96, "Polaris": 576, "Prowler Utility": 32, "Prowler Utility Wikelo Work Special": 32, "RAFT": 192, "RAFT Wikelo Work Special": 192, "Railen": 640, "Reclaimer": 420, "Reclaimer 2949 Best In Show Edition": 420, "Redeemer": 2, "SRV": 12, "Salvation": 6, "Shiv": 32, "Syulen": 6, "Syulen PYAM Exec": 6, "Tiburon": 64, "Tyilui": 96, "UTV": 1, "Valkyrie": 90, "Vulture": 12, "Zeus Mk II CL": 128, "Zeus Mk II ES": 32, "Zeus Mk II ES Wikelo Work Special": 32, "Galaxy Cargo": 720, "Galaxy Medical": 68}, names=["Ruin Station","Megumi Refuelling","Stanton Gateway","Orbituary","Starlight","Checkmate","Patch City","Rod’s Fuel & Supplies","Endgame","Gaslight","Nyx Gateway","Dudley & Daughters","Rat’s Nest","The Golden Riviera","Last Landings","Seer’s Canyon","Fallow Field"], docks=[0,1,2,3,5,9,10], sizes=[32,24,16,8,4,2,1]
 const boxes=(n,m)=>sizes.map(k=>{if(k>m)return 0;let a=Math.floor(n/k);n%=k;return a})
 const sum=a=>a.reduce((x,y)=>x+y,0), init=()=>({ship:'MISC Hull B',cap:512,pos:0,dir:0,jobs:[],next:1})
 function onboard(jobs){
@@ -96,7 +96,7 @@ return `<g class="point" data-site="${i}" tabindex="0" role="button" transform="
 <text class="station" text-anchor="${i===0||i===6||i===7?'middle':side<0?'end':'start'}" fill="${c}" font-weight="600" font-size="15" stroke="#091421" stroke-width="4" paint-order="stroke">${words.map((w,j)=>`<tspan x="${!i?0:i===6||i===7?side*43:side*21}" y="${(!i?-27:i===6||i===7?31:4)+j*19}">${w}</tspan>`).join('')}</text></g>`}).join('')}</svg>`
 }
 const btn=(a,t,c='')=>`<button type="button" class="${c}" data-act="${a}">${t}</button>`,opts=p=>names.map((n,i)=>`<option value="${i}" ${p===i?'selected':''}>${n}</option>`).join('')
-const dock=p=>p>=13?"Off route":docks.includes(p)?'External loading dock':p===10?'Dock status unknown':'No external loading dock'
+const dock=p=>p>=13?"Off route":docks.includes(p)?'External loading dock':'No external loading dock'
 const valid=s=>{let int=Number.isSafeInteger,site=x=>int(x)&&!!names[x];return site(s.pos)&&[-1,0,1].includes(s.dir)&&Object.hasOwn(ships,s.ship)&&int(s.cap)&&s.cap>0&&int(s.next)&&Array.isArray(s.jobs)&&new Set(s.jobs.map(j=>j.id)).size===s.jobs.length&&s.jobs.every(j=>int(j.id)&&j.id>0&&j.id<s.next&&[4,8,32].includes(j.max)&&typeof j.multi==='boolean'&&Array.isArray(j.rows)&&j.rows.length&&(!j.total||(sum(j.rows.map(r=>r.n||1))<=j.total&&(j.rows.some(r=>!r.n)||sum(j.rows.map(r=>r.n))===j.total)))&&j.rows.every(r=>site(r.a)&&site(r.b)&&(j.total?j.multi&&int(j.total)&&j.total>0&&j.total<=99999&&r.n>=0:j.multi||r.a!==r.b)&&r[j.multi?'b':'a']===j.rows[0][j.multi?'b':'a']&&int(r.n)&&(j.total||r.n>0)&&r.n<=99999&&[0,1,2].includes(r.status)))}
 class Cargo extends HTMLElement{
 connectedCallback(){
@@ -135,7 +135,7 @@ $('#import').onchange=async e=>{try{let v=JSON.parse(await e.target.files[0].tex
 function job(j){
 show(j?'Edit contract':'Add contract',`<form><label>Contract type<select id="type"><option>One-to-Many · Distribute</option><option>Many-to-One · Collect</option></select></label><label><span id="from"></span><select id="hub">${opts(j?(j.multi?j.rows[0].b:j.rows[0].a):s.pos)}</select></label><label>Maximum container size<select id="max"><option value="32">32 SCU</option><option value="8">8 SCU</option><option value="4">4 SCU</option></select></label>
 <label id="agg" hidden>Total delivery volume (SCU)<input id="amount" type="number" min="1" max="99999" placeholder="e.g. 481"><p>Enter the delivery total and select the pickup stations. Leave unknown pickup amounts blank.</p></label><div class="bar"><small id="to"></small><small>SCU　　 </small></div><div id="rows"></div>${btn('add','＋ Add station','plain')}<div id="total" class="row"></div>
-<details><summary>Import screenshot or text · Beta</summary><p class="row">Paste a screenshot or text from Primary Objectives. If the layout differs, crop the image to that section. Image recognition loads Tesseract.js from jsDelivr. Your image stays on this device.</p><label class="file">Choose screenshot<input hidden type="file" id="pic" accept="image/*"></label><p id="msg">Press Ctrl + V to paste a screenshot</p><textarea id="txt" rows="5" placeholder="Checkmate 210 SCU"></textarea>${btn('parse','Read objectives')}</details>
+<details><summary>Import screenshot or text · Beta</summary><p class="row">Paste a screenshot or text from Primary Objectives. If the layout differs, crop the image to that section. Image recognition loads Tesseract.js from jsDelivr or unpkg. Your image stays on this device.</p><label class="file">Choose screenshot<input hidden type="file" id="pic" accept="image/*"></label><p id="msg" role="status" style="white-space:pre-line;overflow-wrap:anywhere">Press Ctrl + V to paste a screenshot</p><label for="txt">Recognized objectives · edit before retrying</label><textarea id="txt" rows="5" placeholder="Checkmate 210 SCU"></textarea>${btn('parse','Read objectives')}</details>
 <button class="primary wide">Save contract</button></form>`)
 const multi=()=>!!$('#type').selectedIndex,rows=()=>Array.from(root.querySelectorAll('.line'),el=>{let p=+el.firstChild.value,h=+$('#hub').value;return {a:multi()?p:h,b:multi()?h:p,n:+el.children[1].value,status:0}})
 function update(){let r=rows(),total=multi()?+$('#amount').value:0
@@ -143,12 +143,13 @@ let assigned=sum(r.map(x=>x.n)),unknown=r.filter(x=>!x.n).length
 let error=total&&(assigned>total||(!unknown&&assigned!==total)||assigned+unknown>total)?'Pickup amounts must add up to the delivery total. Leave room for each unfilled pickup.':''
 $('#amount').setCustomValidity(error)
 $('#agg').hidden=!multi();$('#amount').disabled=!multi()
-root.querySelectorAll('.line input').forEach(el=>{el.required=!total;el.placeholder=total?'Optional':'SCU'})
+root.querySelectorAll('.line input').forEach(el=>{el.required=!total&&!($('#amount').required&&multi());el.placeholder=!el.required?'Optional':'SCU'})
 $('#from').textContent=multi()?'Drop-off station':'Pickup station';$('#to').textContent=multi()?'Pickup stations':'Drop-off stations';if(total){
 let free=s.cap-total,available=s.cap-used(s.jobs)-total
 $('#total').innerHTML=`<strong class="${free<0?'orange':'teal'}">${s.ship} · ${total} / ${s.cap} SCU · ${free<0?-free+' SCU over capacity':free+' SCU free'}</strong>
 ${available<0&&free>=0?'<p>Additional space needed with the current load: '+(-available)+' SCU.</p>':''}
 <p>${error||(!assigned?'Only the delivery total is needed.':assigned+' of '+total+' SCU assigned.')}</p><p>${unknown?'Space for the full shipment is reserved from the first pickup.':'All pickup amounts entered.'}</p>${r.some(x=>x.a===x.b)?'<b>At the destination, collect the local cargo before unloading.</b>':''}`;return}
+if(multi()&&$('#amount').required){$('#total').innerHTML='<b>Stations imported. Enter the total SCU from the game to check capacity.</b>';return}
 let n=sum(r.map(x=>x.n)),free=s.cap-used(s.jobs)-n
 $('#total').textContent=n+' SCU · '+sum(r.map(x=>sum(boxes(x.n,+$('#max').value))))+' containers · '+s.ship+' · '+Math.abs(free)+(free<0?' SCU over capacity':' SCU free')}
 function add(p=(+$('#hub').value+1)%13,n=''){
@@ -162,62 +163,100 @@ let msg=$('#msg'),txt=$('#txt')
 async function read(file){
 if(!file)return
 msg.textContent='Reading objectives …'
+let stage='opening the screenshot',worker,img
 try{
-if(!window.Tesseract)await new Promise((ok,no)=>{let script=document.createElement('script');script.src='https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';script.onload=ok;script.onerror=no;document.head.append(script)})
-let img=await createImageBitmap(file),canvas=document.createElement('canvas'),ctx=canvas.getContext('2d')
-let worker=await window.Tesseract.createWorker('eng')
+img=await createImageBitmap(file)
+let canvas=document.createElement('canvas'),ctx=canvas.getContext('2d')
+for(const base of ['https://cdn.jsdelivr.net/npm/','https://unpkg.com/']){
+try{
+stage='loading the OCR library'
+const dist=base+'tesseract.js@5.1.1/dist/'
+if(!window.Tesseract)await new Promise((ok,no)=>{let script=document.createElement('script');script.src=dist+'tesseract.min.js';script.onload=ok;script.onerror=()=>no(Error('Check your connection or browser content settings.'));document.head.append(script)})
+stage='starting OCR or loading English language data'
+worker=await new Promise((resolve,reject)=>{
+let expired=false
+const timer=setTimeout(()=>{expired=true;reject(Error('Loading timed out.'))},20000)
+window.Tesseract.createWorker('eng',1,{workerPath:dist+'worker.min.js',corePath:base+'tesseract.js-core@5.1.1',langPath:base+'@tesseract.js-data/eng@1.0.0/4.0.0_best_int',cacheMethod:'none',errorHandler:reject}).then(w=>{clearTimeout(timer);if(expired)w.terminate();else resolve(w)},reject)
+})
+break
+}catch(err){if(base.includes('unpkg'))throw err}
+}
+stage='recognizing text'
 async function scan(x,y,w,h){
 canvas.width=Math.round(img.width*w*1.6);canvas.height=Math.round(img.height*h*1.6)
 ctx.filter='grayscale(1) invert(1) contrast(180%)'
 ctx.drawImage(img,img.width*x,img.height*y,img.width*w,img.height*h,0,0,canvas.width,canvas.height)
 return (await worker.recognize(canvas)).data.text}
-try{
 let str=img.width/img.height>1.3?await scan(.48,.16,.50,.70):''
 if(!/primary\s+objectives/i.test(str))str=await scan(0,0,1,1)
 txt.value=str.split(/primary\s+objectives/i).pop().trim()
+stage='reading the contract details'
 if(txt.isConnected)parse()
-}finally{img.close();await worker.terminate()}
-}catch{msg.textContent='Image recognition is unavailable. Paste the objective text instead.'}}
+ }catch(err){msg.textContent='Error '+stage+'. '+(err.message||String(err)).slice(0,180)+' You can also paste the objective text.'}
+finally{img?.close();if(worker)await worker.terminate()}}
 $('#pic').onchange=e=>read(e.target.files[0])
 dlg.onpaste=e=>{let f=e.clipboardData.files[0];if(f?.type.startsWith('image/')){e.preventDefault();$('details').open=true;read(f)}}
 $('[data-act=parse]').onclick=parse
 function parse(){
 let str=txt.value.split(/primary\s+objectives/i).pop()
-let match=str.match(/deliver\s+(?:[o0-9]+\s*\/\s*)?(\d{1,5})\s*scu\b[\s\S]*?\bto\s+([^\n]+)/i)
+str=str.replace(/\bde[l1i][i1l]ver\b/gi,'Deliver').replace(/\bc[o0][l1i][l1i]ect\b/gi,'Collect').replace(/\bfr[o0]m\b/gi,'from').replace(/\bt0\b/gi,'to').replace(/\bs\s*c\s*u\b/gi,'SCU')
+function issue(reason,fragment){
+ const snippet=(fragment||'').trim().replace(/\s+/g,' ').slice(0,120)
+ msg.textContent=reason+(snippet?'\n“'+snippet+'”':'')+'\nEdit the text below and select Read objectives.'
+}
+if(!str.trim())return issue('No objective text found. Paste the Deliver and Collect lines.')
+function readDelivery(text){
+ const volume=text.match(/\b(?:[o0-9]+\s*\/\s*)?(\d{1,5})\s*scu\b/i)
+ const destination=text.match(/\bto\s+([\s\S]+)/i)
+ return {n:Number(volume?.[1]),target:destination?station(destination[1]):-1}
+}
 let station=line=>{
  let clean=x=>x.toLowerCase().replace(/[^a-z0-9]/g,'').replace('refuelling','refueling')
  let key=clean(line)
- return names.findIndex((n,i)=>key.startsWith(clean(n))||({1:'megumi',2:'stantongate',7:'rodsfuel',11:'dudleyanddaughters'})[i]&&key.startsWith(({1:'megumi',2:'stantongate',7:'rodsfuel',11:'dudleyanddaughters'})[i]))
+ return names.findIndex((n,i)=>key.startsWith(clean(n))||({1:'megumi',2:'stantongate',7:'rodsfuel',11:'dudleyanddaughters',13:'goldenriviera'})[i]&&key.startsWith(({1:'megumi',2:'stantongate',7:'rodsfuel',11:'dudleyanddaughters',13:'goldenriviera'})[i]))
 }
 let blocks=str.split(/\bdeliver\b/i).slice(1)
 if(blocks.length>1){
  let entries=blocks.map(block=>{
  let [delivery,...pickups]=block.split(/\bcollect\b/i)
- let m=delivery.match(/^\s*(?:[o0-9]+\s*\/\s*)?(\d{1,5})\s*scu\b[\s\S]*?\bto\s+([\s\S]+)/i)
+ const m=readDelivery(delivery)
  let source=pickups[0]?.match(/\bfrom\s+([\s\S]+)/i)
- if(!m||!+m[1]||!source||pickups.length!==1)return null
- return {a:station(source[1]),b:station(m[2]),n:+m[1]}
+ if(!m.n||!source||pickups.length!==1||m.target<0||station(source[1])<0)return null
+ return {a:station(source[1]),b:m.target,n:m.n}
  })
+ const bad=entries.indexOf(null)
+ if(bad>=0)return issue('Check delivery '+(bad+1)+' for a valid SCU amount, destination and pickup station.',blocks[bad])
  if(entries.some(x=>!x||x.a<0||x.b<0||x.a===x.b||x.a!==entries[0].a)||str.split(/\bcollect\b/i).length!==entries.length+1){
  msg.textContent='Check each delivery amount, destination and shared pickup. Unknown stations must be added to the catalog first.';return}
- $('#type').selectedIndex=0;$('#amount').value='';$('#hub').value=entries[0].a
+ $('#type').selectedIndex=0;$('#amount').required=false;$('#amount').value='';$('#hub').value=entries[0].a
  $('#rows').replaceChildren();entries.forEach(x=>add(x.b,x.n))
  msg.textContent='One-to-Many · Check the delivery amounts and select the maximum container size.'
  update();return
 }
 if(/deliver|collect/i.test(str)){
-let target=match?station(match[2]):-1,parts=str.split(/\bcollect\b/i).slice(1),pick=parts.map(x=>station(x.split(/\bfrom\s+/i).pop()))
-if(target<0||!+match[1]||!parts.length||pick.includes(-1)){msg.textContent='Could not read the destination, total volume or pickup locations. Check the text.';return}
-$('#type').selectedIndex=1;$('#hub').value=target;$('#amount').value=+match[1]
+const {target,n}=readDelivery((blocks[0]||'').split(/\bcollect\b/i)[0])
+let parts=str.split(/\bcollect\b/i).slice(1),pick=parts.map(x=>station(x.split(/\bfrom\s+/i).pop()))
+const delivery=blocks[0]?.split(/\bcollect\b/i)[0]
+if(!delivery)return issue('Missing Deliver line.',str)
+if(target<0)return issue('Unknown destination. Check the station name after “to” against the station list.',delivery)
+
+if(!parts.length)return issue('No pickup found. Include the Collect lines with “from” and the station name.',delivery)
+if(pick.includes(-1))return issue('Unknown pickup station in Collect line '+(pick.indexOf(-1)+1)+'. Check the name against the station list.',parts[pick.indexOf(-1)])
+$('#type').selectedIndex=1;$('#hub').value=target;$('#amount').value=n||'';$('#amount').required=!n
 $('#rows').replaceChildren();for(let p of new Set(pick))add(p)
-msg.textContent='Check the pickups and destination, then select the container size.'
-update();return}
+update()
+if(!n){
+ msg.textContent='Stations imported. The delivery amount is unclear or cut off. Check the game and enter the total SCU below.'
+ $('#amount').focus()
+ $('#amount').scrollIntoView({block:'center'})
+}else msg.textContent='Check the pickups and destination, then select the container size.'
+return}
 
 let found=[]
 for(let line of txt.value.split('\n')){
 let m=line.match(/(\d{1,5})\s*SCU/i),p=names.findIndex(n=>line.toLowerCase().includes(n.split(' ')[0].split('’')[0].toLowerCase()))
 if(m&&p>=0&&p!==+$('#hub').value)found.push([p,+m[1]])}
-if(found.length){$('#amount').value='';$('#rows').replaceChildren();found.forEach(x=>add(...x))}
+if(found.length){$('#amount').required=false;$('#amount').value='';$('#rows').replaceChildren();found.forEach(x=>add(...x))}
 msg.textContent=found.length+' rows detected. Check for missing entries.'}
 }
 root.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.hasAttribute('data-site'))e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))})
